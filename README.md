@@ -1,5 +1,7 @@
 # Assignment 3: Temperature Conversion
 
+> **Warning:** Only create `temperature.c`. Do not touch `Makefile`, `tests/`, or any other file already in the repository. Unauthorised changes to these files will cause your submission to fail automatically.
+
 ## Objective
 
 Create a file named `temperature.c` that reads a temperature in Celsius from the user and prints the equivalent temperature in Fahrenheit, formatted to two decimal places.
