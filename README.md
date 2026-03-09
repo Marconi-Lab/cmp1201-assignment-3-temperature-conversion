@@ -27,14 +27,6 @@ Temperature in Fahrenheit: 212.00
 
 Before writing your code, write out the algorithm (step-by-step instructions in plain English) and save it as a `.doc` or `.docx` file. Submit both the algorithm document and your `temperature.c` as instructed in earlier assignments.
 
-## Testing Locally
-
-```bash
-make test-boiling    # checks that 100 C converts to 212.00 F
-make test-freezing   # checks that 0 C converts to 32.00 F
-make test            # runs both
-```
-
 ## Submission
 
 Submit your work as instructed in earlier assignments — push to your GitHub repository and verify the autograder passes in the **Actions** tab.
