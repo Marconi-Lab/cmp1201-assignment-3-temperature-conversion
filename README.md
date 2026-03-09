@@ -2,7 +2,7 @@
 
 ## Objective
 
-Complete `temperature.c` so that it reads a temperature in Celsius from the user and prints the equivalent temperature in Fahrenheit, formatted to two decimal places.
+Create a file named `temperature.c` that reads a temperature in Celsius from the user and prints the equivalent temperature in Fahrenheit, formatted to two decimal places.
 
 ## Conversion Formula
 
@@ -30,7 +30,9 @@ Before writing your code, write out the algorithm (step-by-step instructions in 
 ## Testing Locally
 
 ```bash
-make test
+make test-boiling    # checks that 100 C converts to 212.00 F
+make test-freezing   # checks that 0 C converts to 32.00 F
+make test            # runs both
 ```
 
 ## Submission

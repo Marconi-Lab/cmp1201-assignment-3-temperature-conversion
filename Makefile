@@ -4,5 +4,10 @@ a.out: temperature.c
 clean:
 	rm -f a.out
 
-test: a.out
-	bash tests/test.sh
+test-boiling: a.out
+	bash tests/test_boiling.sh
+
+test-freezing: a.out
+	bash tests/test_freezing.sh
+
+test: test-boiling test-freezing
